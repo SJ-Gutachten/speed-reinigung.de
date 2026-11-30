@@ -4304,3 +4304,6 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 /* Logo-Link im Seitenkopf: verändert weder Anordnung noch Farbe. */
 .logo-link { display: contents; color: inherit; }
 
+/* Eigener Film auf der Startseite: füllt den Videorahmen wie zuvor das eingebettete YouTube-Video. */
+.w-video video.film { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; background-color: #000; border: none; }
+

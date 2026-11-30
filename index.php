@@ -17,8 +17,8 @@ require __DIR__ . '/includes/header.php';
 <p class="paragraph-64">Ein sauberes Umfeld steigert nicht nur das Wohlbefinden Ihrer Mitarbeiter und Kunden, sondern auch den Erfolg Ihres Unternehmens. Ob Büro, Praxis oder privater Haushalt – wir sorgen dafür, dass Ihre Räumlichkeiten stets im besten Licht erscheinen. </p>
 </div>
 <div class="w-layout-grid grid unter">
-<div id="Youtube" style="padding-top:56.17021276595745%" class="video w-video w-embed">
-<iframe class="embedly-embed" src="https://www.youtube-nocookie.com/embed/lqxQHXDaUCY?start=20" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no" title="Speed Gebäudereinigung - Gebäudeinnenreinigung, Unterhaltsreinigung in München"></iframe>
+<div id="Film" style="padding-top:56.25%" class="video w-video w-embed">
+<video class="film" controls playsinline preload="none" width="1280" height="720" poster="/assets/img/speed-mission-clean-munich-poster.jpg" title="SPEED – Mission Clean Munich: Werbefilm der Speed Gebäudereinigung München"><source src="/assets/video/speed-mission-clean-munich.mp4" type="video/mp4"/><a href="/assets/video/speed-mission-clean-munich.mp4">Film „SPEED – Mission Clean Munich“ ansehen</a></video>
 </div>
 <div id="w-node-b9c8a1ff-96ef-e7bb-d2ca-7b9b5a9a397c-4a1e8e94" data-w-id="b9c8a1ff-96ef-e7bb-d2ca-7b9b5a9a397c" style="opacity:0" class="content1 mittig">
 <div class="benefits-div-block"><img src="/assets/img/icon-haken.svg" loading="lazy" width="90" alt="Häkchen-Icon" class="image-3"/>
