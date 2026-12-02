@@ -9,55 +9,38 @@ $page = [
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/includes/header.php';
 ?>
-<section class="section3">
-<h1 class="heading2 heading-2 wie-h3">Unsere Leistungen<br/></h1>
-<p class="paragraph-62">Ob als Alleinerziehender,  berufstätige Mutter oder Patchworkfamilie: Immer mehr Verbraucher spüren die Auswirkungen des zunehmenden Drucks in puncto Arbeitszeiten, Multitasking und Stress. Mit der Zeit bleiben Freizeit, familiäres Miteinander und langfristige Organisation des eigenen Haushaltes auf der Strecke. Im Zuge dieser Entwicklung vertrauen immer mehr Betroffenen ihrer Reinigungskraft. München ist als Großstadt insbesondere von alltäglicher Hektik und Stress betroffen. Eine Reinigungskraft kann hier  wahre Wunder wirken.</p>
-<div class="w-layout-grid grid_leistungen">
-<div class="no_overflow"><img src="/assets/img/teppichreinigung-700x410.jpg" loading="lazy" width="Auto" alt="Teppichreinigung" class="image3 nn"/>
-<div data-w-id="93dfe777-0e2e-20f9-489e-bf2cb9346db0" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Teppichreinigung</h4>
-</div>
-</div>
-<div id="w-node-_93dfe777-0e2e-20f9-489e-bf2cb9346db3-4a1e8e9c" class="no_overflow"><img width="600" height="360" src="/assets/img/hausmeisterdienste.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Hausmeisterdienste" class="image3"/>
-<div data-w-id="93dfe777-0e2e-20f9-489e-bf2cb9346db5" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Hausmeisterdienste</h4>
-</div>
-</div>
-<div id="w-node-_93dfe777-0e2e-20f9-489e-bf2cb9346db8-4a1e8e9c" class="no_overflow"><img width="700" height="410" src="/assets/img/cleaning-34-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Unterhaltsreinigung" class="image3"/>
-<div data-w-id="93dfe777-0e2e-20f9-489e-bf2cb9346dba" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Unterhaltsreinigung<br/></h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/2reinigung-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Glasreinigung" class="image3"/>
-<div data-w-id="046aedf8-afda-835f-9338-4d213f713cac" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Glasreinigung</h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/cleaning-3-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Büroreinigung" class="image3"/>
-<div data-w-id="ab673e6f-a977-78b8-2d4a-e6abbcc2ffe0" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Büroreinigung</h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/speed-gebaeudereinigung-muenchen-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Gebäudereinigung" class="image3"/>
-<div data-w-id="d85c2764-613c-ab46-97ec-6be9dc8dd2cd" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Gebäudereinigung</h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/osmosereinigung-700x410.jpeg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Osmosenreinigung" class="image3"/>
-<div data-w-id="a38ec972-5637-d996-b540-b51d0eb9a49f" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Osmosenreinigung</h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/6reinigung-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Fassadenreinigung" class="image3"/>
-<div data-w-id="219da3db-ca3b-9321-8b94-372b4db87b48" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Fassadenreinigung</h4>
-</div>
-</div>
-<div class="no_overflow"><img width="700" height="410" src="/assets/img/cleaning-33-700x410.jpg" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Grundreinigung" class="image3"/>
-<div data-w-id="7c483243-a4f7-84af-1013-c45ba1d692bd" class="content_block_leistungen">
-<h4 class="heading1 heading-2">Grundreinigung</h4>
-</div>
-</div>
+<main class="sp">
+<section class="sp-kopf">
+<div class="sp-wrap">
+<p class="sp-eyebrow">Leistungen</p>
+<h1 class="sp-h1">Alles für saubere Gebäude – aus einer Hand</h1>
+<p class="sp-lead">Von der regelmäßigen Büroreinigung bis zur Glasfassade: Wir reinigen gewerbliche und private Objekte in München und Umgebung.</p>
 </div>
 </section>
+<section class="sp-abschnitt">
+<div class="sp-wrap">
+<div class="sp-liste">
+<article id="bueroreinigung" class="sp-leistung"><img src="/assets/img/cleaning-3-700x410.jpg" width="700" height="410" loading="lazy" alt="Büroreinigung"/><div><h2>Büroreinigung</h2><p>Saubere Arbeitsplätze, Besprechungsräume, Küchen und Sanitärbereiche. Wir reinigen nach einem festen Plan – auf Wunsch früh morgens, abends oder am Wochenende, damit Ihr Betrieb ungestört weiterläuft.</p></div></article>
+<article id="glasreinigung" class="sp-leistung"><img src="/assets/img/2reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt="Glasreinigung"/><div><h2>Glas- und Fensterreinigung</h2><p>Streifenfreie Fenster, Rahmen, Schaufenster und Glasfassaden – innen und außen, auch an schwer zugänglichen Stellen.</p><p class="sp-preis">Bereits ab 1,99 € pro m²*</p></div></article>
+<article id="fassadenreinigung" class="sp-leistung"><img src="/assets/img/6reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt="Fassadenreinigung"/><div><h2>Fassadenreinigung</h2><p>Schmutz, Staub und Ablagerungen entfernen wir schonend von Glas-, Stein- und Metallfassaden. So bleibt Ihr Gebäude gepflegt und die Oberfläche geschützt.</p></div></article>
+<article id="unterhaltsreinigung" class="sp-leistung"><img src="/assets/img/cleaning-34-700x410.jpg" width="700" height="410" loading="lazy" alt="Unterhaltsreinigung"/><div><h2>Unterhaltsreinigung</h2><p>Die regelmäßige Reinigung Ihrer Räume – täglich, wöchentlich oder in dem Rhythmus, der zu Ihrem Objekt passt. Mit festen Ansprechpartnern und gleichbleibender Qualität.</p></div></article>
+<article id="grundreinigung" class="sp-leistung"><img src="/assets/img/cleaning-33-700x410.jpg" width="700" height="410" loading="lazy" alt="Grundreinigung"/><div><h2>Grundreinigung</h2><p>Gründliche Tiefenreinigung von Böden, Oberflächen und Sanitärbereichen – zum Beispiel nach Umbau oder Umzug, vor einer Übergabe oder als jährliche Auffrischung.</p></div></article>
+<article id="teppichreinigung" class="sp-leistung"><img src="/assets/img/teppichreinigung-700x410.jpg" width="700" height="410" loading="lazy" alt="Teppichreinigung"/><div><h2>Teppichreinigung</h2><p>Fasertiefe Reinigung von Teppichböden und Läufern in Büro, Praxis und Wohnung. Flecken und Gerüche werden entfernt, die Fasern geschont.</p></div></article>
+<article id="gebaeudereinigung" class="sp-leistung"><img src="/assets/img/speed-gebaeudereinigung-muenchen-700x410.jpg" width="700" height="410" loading="lazy" alt="Gebäudereinigung"/><div><h2>Gebäudereinigung</h2><p>Treppenhäuser, Eingangsbereiche, Aufzüge, Tiefgaragen und Gemeinschaftsflächen: Wir übernehmen die komplette Reinigung Ihres Gebäudes.</p></div></article>
+<article id="osmosereinigung" class="sp-leistung"><img src="/assets/img/osmosereinigung-700x410.jpeg" width="700" height="410" loading="lazy" alt="Osmosereinigung"/><div><h2>Osmosereinigung</h2><p>Reinigung mit entmineralisiertem Wasser: Glasflächen, Fassaden und Wintergärten trocknen streifenfrei – ganz ohne chemische Zusätze.</p></div></article>
+<article id="hausmeisterdienste" class="sp-leistung"><img src="/assets/img/hausmeisterdienste.jpg" width="600" height="360" loading="lazy" alt="Hausmeisterdienste"/><div><h2>Hausmeisterdienste</h2><p>Wir kümmern uns um Ihre Immobilie: regelmäßige Kontrollgänge, kleine Reparaturen und die Pflege der Außenbereiche.</p></div></article>
+</div>
+<p class="sp-fussnote">* Preis netto zzgl. gesetzlicher Umsatzsteuer, abhängig von Flächengröße, Zugänglichkeit, Verschmutzungsgrad und Leistungsumfang.</p>
+</div>
+</section>
+<section class="sp-cta">
+<div class="sp-wrap sp-cta-grid">
+<div>
+<h2 class="sp-h2 sp-links sp-weiss">Ihre Leistung ist nicht dabei?</h2>
+<p>Sprechen Sie uns an – wir erstellen Ihnen ein unverbindliches Angebot für Ihr Objekt.</p>
+</div>
+<div class="sp-buttons"><a href="/kontakt" class="sp-btn sp-btn-gruen">Angebot anfordern</a><a href="tel:+491785755641" class="sp-btn sp-btn-rand">0178 5755641</a></div>
+</div>
+</section>
+</main>
 <?php require __DIR__ . '/includes/footer.php'; ?>

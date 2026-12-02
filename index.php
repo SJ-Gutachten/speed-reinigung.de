@@ -36,12 +36,12 @@ require __DIR__ . '/includes/header.php';
 <h2 class="sp-h2">Unsere Leistungen</h2>
 <p class="sp-unter">Von der täglichen Büroreinigung bis zur Glasfassade – alles aus einer Hand.</p>
 <div class="sp-karten">
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-3-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Büroreinigung</h3><p>Saubere Arbeitsplätze, Küchen und Sanitärräume – auf Wunsch außerhalb Ihrer Bürozeiten.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/2reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Glas- und Fensterreinigung</h3><p>Streifenfreie Fenster, Rahmen und Glasflächen. <strong>Bereits ab 1,99 € pro m²*</strong></p><span class="sp-mehr">Mehr erfahren</span></div></a>
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/6reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Fassadenreinigung</h3><p>Schonende Reinigung von Glas-, Stein- und Metallfassaden für einen gepflegten ersten Eindruck.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-34-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Unterhaltsreinigung</h3><p>Regelmäßige Reinigung nach festem Plan – täglich, wöchentlich oder nach Bedarf.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-33-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Grundreinigung</h3><p>Gründliche Tiefenreinigung, zum Beispiel nach Umbau, Umzug oder vor der Übergabe.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
-<a href="/leistungen" class="sp-karte"><img src="/assets/img/teppichreinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Teppichreinigung</h3><p>Fasertiefe Reinigung von Teppichböden und Läufern in Büro, Praxis und Wohnung.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#bueroreinigung" class="sp-karte"><img src="/assets/img/cleaning-3-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Büroreinigung</h3><p>Saubere Arbeitsplätze, Küchen und Sanitärräume – auf Wunsch außerhalb Ihrer Bürozeiten.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#glasreinigung" class="sp-karte"><img src="/assets/img/2reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Glas- und Fensterreinigung</h3><p>Streifenfreie Fenster, Rahmen und Glasflächen. <strong>Bereits ab 1,99 € pro m²*</strong></p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#fassadenreinigung" class="sp-karte"><img src="/assets/img/6reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Fassadenreinigung</h3><p>Schonende Reinigung von Glas-, Stein- und Metallfassaden für einen gepflegten ersten Eindruck.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#unterhaltsreinigung" class="sp-karte"><img src="/assets/img/cleaning-34-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Unterhaltsreinigung</h3><p>Regelmäßige Reinigung nach festem Plan – täglich, wöchentlich oder nach Bedarf.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#grundreinigung" class="sp-karte"><img src="/assets/img/cleaning-33-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Grundreinigung</h3><p>Gründliche Tiefenreinigung, zum Beispiel nach Umbau, Umzug oder vor der Übergabe.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen#teppichreinigung" class="sp-karte"><img src="/assets/img/teppichreinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Teppichreinigung</h3><p>Fasertiefe Reinigung von Teppichböden und Läufern in Büro, Praxis und Wohnung.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
 </div>
 <p class="sp-fussnote">* Preis netto zzgl. gesetzlicher Umsatzsteuer, abhängig von Flächengröße, Zugänglichkeit, Verschmutzungsgrad und Leistungsumfang.</p>
 <p class="sp-mitte"><a href="/leistungen" class="sp-btn sp-btn-dunkel">Alle Leistungen ansehen</a></p>
@@ -82,5 +82,4 @@ require __DIR__ . '/includes/header.php';
 </div>
 </section>
 </main>
-<div class="sp-mobil-leiste"><a href="tel:+491785755641">Anrufen</a><a href="/kontakt" class="sp-mobil-gruen">Angebot anfordern</a></div>
 <?php require __DIR__ . '/includes/footer.php'; ?>

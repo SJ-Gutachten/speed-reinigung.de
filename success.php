@@ -9,11 +9,14 @@ $page = [
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/includes/header.php';
 ?>
-<div class="success">
-<div class="w-container">
-<div class="div-block-41 highlights">
-<h1 class="success1 heading-1 wie-h2">Vielen Dank für Ihre Nachricht!<br/>Wir werden Ihr Anliegen innerhalb von 24 Stunden bearbeiten.</h1>
+<main class="sp">
+<section class="sp-kopf sp-meldung">
+<div class="sp-wrap">
+<p class="sp-eyebrow">Kontakt</p>
+<h1 class="sp-h1">Vielen Dank für Ihre Nachricht!</h1>
+<p class="sp-lead">Wir werden Ihr Anliegen innerhalb von 24 Stunden bearbeiten.</p>
+<div class="sp-buttons"><a href="/" class="sp-btn sp-btn-gruen">Zur Startseite</a></div>
 </div>
-</div>
-</div>
+</section>
+</main>
 <?php require __DIR__ . '/includes/footer.php'; ?>

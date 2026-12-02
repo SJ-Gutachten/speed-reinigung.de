@@ -4375,6 +4375,93 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 
 .sp-mobil-leiste { display: none; }
 
+/* Seitenkopf der Unterseiten */
+.sp-kopf { background-color: var(--sp-dunkel); color: #fff; padding: 64px 0 68px; }
+.sp-kopf .sp-lead { margin-bottom: 0 !important; max-width: 640px; }
+
+/* Leistungsseite */
+.sp-liste { display: grid; gap: 28px; }
+.sp-leistung { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 34px; align-items: center; padding: 18px; border: 1px solid #e3e4e3; border-radius: 12px; background-color: #fff; scroll-margin-top: 20px; }
+.sp-leistung img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+.sp .sp-leistung h2 { font-size: 25px; line-height: 1.25; font-weight: 700; margin-bottom: 10px; }
+.sp-leistung p { color: var(--sp-grau); }
+.sp-leistung .sp-preis { color: var(--sp-gruen-dunkel); font-weight: 700; margin-top: 10px; }
+
+/* Galerie */
+.sp-galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.sp-galerie-bild { display: block; border-radius: 10px; overflow: hidden; background-color: var(--sp-hell); }
+.sp-galerie-bild img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: transform .25s; }
+.sp-galerie-bild:hover img { transform: scale(1.04); }
+.sp-galerie-bild:focus-visible { outline: 3px solid var(--sp-gruen); outline-offset: 3px; }
+
+/* Kontaktseite */
+.sp-kontakt { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 56px; align-items: start; }
+.sp .sp-kontakt h2 { font-size: 25px; line-height: 1.25; font-weight: 700; margin-bottom: 20px; }
+.sp-kontakt-daten ul { display: grid; gap: 16px; margin-bottom: 26px !important; }
+.sp-kontakt-daten li span { display: block; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--sp-grau); }
+.sp-kontakt-daten a { color: var(--sp-text); font-weight: 500; text-decoration: none; }
+.sp-kontakt-daten a:hover { color: var(--sp-gruen-dunkel); }
+.sp-karte-link img { width: 100%; border-radius: 12px; border: 1px solid #e3e4e3; }
+.sp-form { background-color: var(--sp-hell); border-radius: 12px; padding: 32px; }
+.sp-form form { display: grid; gap: 8px; margin: 0; }
+.sp-form-zeile { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sp-form label { display: block; font-size: 15px; font-weight: 500; margin: 10px 0 6px; }
+.sp-form input[type="text"], .sp-form input[type="email"], .sp-form textarea { display: block; width: 100%; padding: 12px 14px; border: 1px solid #c9cac9; border-radius: 8px; background-color: #fff; color: var(--sp-text); font: inherit; font-size: 16px; line-height: 1.4; }
+.sp-form textarea { resize: vertical; min-height: 140px; }
+.sp-form input:focus-visible, .sp-form textarea:focus-visible { outline: 3px solid var(--sp-gruen); outline-offset: 1px; border-color: var(--sp-gruen); }
+.sp-form .sp-form-haken { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; font-size: 14px; font-weight: 400; color: var(--sp-grau); margin: 14px 0 12px; }
+.sp-form-haken input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--sp-gruen); }
+.sp-form-haken a { color: var(--sp-gruen-dunkel); }
+.sp-form input[type="submit"] { cursor: pointer; justify-self: start; min-width: 180px; font-family: inherit; }
+.sp-form input[type="submit"]:disabled { opacity: .6; cursor: default; }
+.sp-form-ok, .sp-form-fehler { display: none; margin-top: 16px; padding: 16px 18px; border-radius: 8px; text-align: left; }
+.sp-form-ok { background-color: #e3f6ea; color: #0b5c2e; }
+.sp-form-fehler { background-color: #fde8e6; color: #8f1d14; }
+
+/* Kopf der Website (alle Seiten) */
+.sph { background-color: #262626; border-bottom: 1px solid rgba(255,255,255,.08); font-family: 'Ubuntu', Arial, sans-serif; position: relative; z-index: 950; }
+.sph *, .spf * { box-sizing: border-box; }
+.sph-innen { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1180px; margin: 0 auto; padding: 12px 24px; }
+.sph-logo { display: block; flex: none; }
+.sph-logo img { display: block; width: 190px; height: auto; }
+.sph-schalter { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.sph-burger { display: none; }
+.sph-nav { display: flex; align-items: center; gap: 6px; }
+.sph-nav a { text-decoration: none; }
+.sph-link { color: #e6e6e5; font-size: 16px; font-weight: 500; padding: 10px 14px; border-radius: 6px; }
+.sph-link:hover { color: #fff; background-color: rgba(255,255,255,.08); }
+.sph-link[aria-current="page"] { color: #01ae50; }
+.sph-tel { color: #fff; font-size: 16px; font-weight: 500; padding: 10px 14px; margin-left: 10px; white-space: nowrap; }
+.sph-tel:hover { color: #01ae50; }
+.sph-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border-radius: 8px; background-color: #01ae50; color: #fff; font-size: 16px; font-weight: 500; white-space: nowrap; }
+.sph-btn:hover { background-color: #018f42; color: #fff; }
+.sph a:focus-visible, .spf a:focus-visible, .sph-schalter:focus-visible + .sph-burger { outline: 3px solid #01ae50; outline-offset: 2px; }
+
+/* Fuß der Website (alle Seiten) */
+.spf { background-color: #1c1c1c; color: #c9c9c8; font-family: 'Ubuntu', Arial, sans-serif; font-size: 16px; line-height: 1.7; }
+.spf-innen { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; max-width: 1180px; margin: 0 auto; padding: 56px 24px 40px; }
+.spf-marke img { display: block; width: 180px; height: auto; margin-bottom: 14px; }
+.spf h2 { margin: 0 0 12px; font-size: 14px; line-height: 1.4; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
+.spf p { margin: 0; line-height: 1.7; }
+.spf a { color: #c9c9c8; text-decoration: none; }
+.spf a:hover { color: #01ae50; }
+.spf-unten { border-top: 1px solid rgba(255,255,255,.1); max-width: 1180px; margin: 0 auto; padding: 18px 24px 22px; font-size: 14px; color: #8f8f8e; }
+
+@media screen and (max-width: 900px) {
+  .sph-burger { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 10px; border-radius: 6px; cursor: pointer; }
+  .sph-burger span { display: block; height: 2px; background-color: #fff; border-radius: 2px; }
+  .sph-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 18px 18px; background-color: #262626; border-bottom: 1px solid rgba(255,255,255,.08); box-shadow: 0 18px 30px rgba(0,0,0,.3); }
+  .sph-schalter:checked ~ .sph-nav { display: flex; }
+  .sph-link, .sph-tel { padding: 14px 6px; margin: 0; border-bottom: 1px solid rgba(255,255,255,.08); border-radius: 0; }
+  .sph-btn { justify-content: center; margin-top: 14px; min-height: 50px; }
+  .sph-logo img { width: 160px; }
+  .spf-innen { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .sp-kopf { padding: 44px 0 48px; }
+  .sp-leistung { grid-template-columns: 1fr; gap: 18px; }
+  .sp-galerie { grid-template-columns: repeat(3, 1fr); }
+  .sp-kontakt { grid-template-columns: 1fr; gap: 40px; }
+}
+
 @media screen and (max-width: 900px) {
   .sp-hero { padding: 48px 0 56px; }
   .sp-hero-grid, .sp-warum { grid-template-columns: 1fr; gap: 36px; }
@@ -4392,9 +4479,20 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
   .sp-fakt strong { font-size: 28px; }
   .sp-fakt span { font-size: 13px; }
   .sp-buttons .sp-btn { width: 100%; }
+  .sp-galerie { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .sp-form { padding: 22px 18px; }
+  .sp-form-zeile { grid-template-columns: 1fr; gap: 0; }
+  .sp-form input[type="submit"] { width: 100%; }
+  .spf-innen { grid-template-columns: 1fr; gap: 26px; padding: 40px 18px 28px; }
+  .spf-unten { padding: 16px 18px 20px; }
+  .sph-innen { padding: 10px 18px; }
   .sp-mobil-leiste { display: grid; grid-template-columns: 1fr 1.4fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900; background-color: #262626; box-shadow: 0 -4px 16px rgba(0,0,0,.25); padding-bottom: env(safe-area-inset-bottom); font-family: 'Ubuntu', Arial, sans-serif; }
   .sp-mobil-leiste a { display: flex; align-items: center; justify-content: center; min-height: 54px; color: #fff; font-size: 16px; font-weight: 500; text-decoration: none; }
   .sp-mobil-leiste .sp-mobil-gruen { background-color: #01ae50; }
   body { padding-bottom: 54px; }
 }
 
+
+/* Meldungsseiten (404, Danke) */
+.sp-meldung { padding: 96px 0 110px; }
+.sp-meldung .sp-lead { margin-bottom: 30px !important; }
