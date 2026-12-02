@@ -4493,6 +4493,24 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 }
 
 
+/* Handy: Die alte Webflow-Regel "p { font-size: 12px }" (bis 479 px) darf im neuen Design nicht greifen. */
+:where(.sp) p, :where(.spf) p { font-size: inherit; }
+.spf a { display: inline-block; padding: 3px 0; }
+.sp-kontakt-daten a { display: inline-block; padding: 4px 0; font-size: 18px; }
+.sp-kontakt-daten a.sp-karte-link { display: block; padding: 0; }
+
+@media screen and (max-width: 600px) {
+  .spf { font-size: 16px; }
+  .spf a { padding: 7px 0; }
+  .spf p { line-height: 1.4; }
+  .sp-kontakt-daten a { padding: 8px 0; }
+  .sp-fussnote, .sp-film-hinweis { font-size: 13px; }
+}
+
+@media screen and (max-width: 900px) {
+  .sp-warum-bild img { aspect-ratio: 1 / 1; object-position: 50% 35%; }
+}
+
 /* Meldungsseiten (404, Danke) */
 .sp-meldung { padding: 96px 0 110px; }
 .sp-meldung .sp-lead { margin-bottom: 30px !important; }

@@ -20,7 +20,7 @@
 </div>
 <div class="spf-unten">© <?= date('Y') ?> Speed Gebäudereinigung München</div>
 </footer>
-<div class="sp-mobil-leiste"><a href="tel:+491785755641">Anrufen</a><a href="/kontakt" class="sp-mobil-gruen">Angebot anfordern</a></div>
+<div class="sp-mobil-leiste"><a href="tel:+491785755641">Anrufen</a><a href="<?= ($page['path'] ?? '') === '/kontakt' ? '#Kontaktformular' : '/kontakt' ?>" class="sp-mobil-gruen">Angebot anfordern</a></div>
 <script src="/assets/js/jquery-3.5.1.min.js" type="text/javascript"></script>
 <script src="/assets/js/webflow.schunk.36b8fb49256177c8.js" type="text/javascript"></script>
 <script src="/assets/js/webflow.schunk.a8ae3bd3d5845114.js" type="text/javascript"></script>
