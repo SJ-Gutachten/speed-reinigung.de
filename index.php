@@ -27,7 +27,7 @@ require __DIR__ . '/includes/header.php';
 <section class="sp-fakten" aria-label="Speed in Zahlen">
 <div class="sp-wrap sp-fakten-grid">
 <div class="sp-fakt"><strong>35</strong><span>Jahre Erfahrung</span></div>
-<div class="sp-fakt"><strong>Über 100</strong><span>betreute Objekte</span></div>
+<div class="sp-fakt"><strong>Über 100</strong><span>Objekte in laufender Betreuung</span></div>
 </div>
 </section>
 <section class="sp-abschnitt">
