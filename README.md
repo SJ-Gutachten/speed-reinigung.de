@@ -107,4 +107,6 @@ Testanfragen landen dann in `storage/testmail.txt`.
 
 Überschriften, deren Ebene geändert wurde, tragen die Klasse `wie-h1`, `wie-h2` oder `wie-h3`, damit sie aussehen wie zuvor.
 
-Das Impressum ist unverändert. Die Datenschutzerklärung wurde an den Umzug angepasst (Hoster genannt, Abschnitte zu consentmanager und Adobe Fonts entfernt, Elfsight ergänzt); das Video ist jetzt direkt über youtube-nocookie.com eingebunden.
+Das Impressum ist unverändert. Die Datenschutzerklärung wurde an den Umzug und im Dezember 2026 an die neue Startseite angepasst:
+Hoster genannt, Abschnitte zu consentmanager, Adobe Fonts, YouTube und Elfsight entfernt (beides ist nicht mehr eingebunden),
+Abschnitt zur Besucherzählung und Hinweis auf Dateianhänge im Kontaktformular ergänzt.
