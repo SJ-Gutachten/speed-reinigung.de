@@ -9,137 +9,78 @@ $page = [
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/includes/header.php';
 ?>
-<section class="section-51">
-<div class="w-layout-blockcontainer container-sectiobn-headline w-container">
-<h1 class="heading-5"><strong class="bold-text-14">Willkommen bei Speed Gebäudereinigung München – Ihr Partner für Sauberkeit und Wohlbefinden</strong></h1>
+<main class="sp">
+<section class="sp-hero">
+<div class="sp-wrap sp-hero-grid">
+<div class="sp-hero-text">
+<p class="sp-eyebrow">Speed Gebäudereinigung München</p>
+<h1 class="sp-h1">Gebäudereinigung in München. <span class="sp-gruen">Schnell, gründlich, zuverlässig.</span></h1>
+<p class="sp-lead">Büros, Praxen, Glasflächen und Fassaden – wir halten Ihre Räume sauber, pünktlich und ohne versteckte Kosten.</p>
+<div class="sp-buttons"><a href="/kontakt" class="sp-btn sp-btn-gruen">Angebot anfordern</a><a href="tel:+491785755641" class="sp-btn sp-btn-rand">Anrufen: 0178 5755641</a></div>
 </div>
-<div class="w-layout-blockcontainer container-12 w-container">
-<p class="paragraph-64">Ein sauberes Umfeld steigert nicht nur das Wohlbefinden Ihrer Mitarbeiter und Kunden, sondern auch den Erfolg Ihres Unternehmens. Ob Büro, Praxis oder privater Haushalt – wir sorgen dafür, dass Ihre Räumlichkeiten stets im besten Licht erscheinen. </p>
-</div>
-<div class="w-layout-grid grid unter">
-<div id="Film" style="padding-top:56.25%" class="video w-video w-embed">
-<video class="film" controls playsinline preload="none" width="1280" height="720" poster="/assets/img/speed-mission-clean-munich-poster.jpg" title="SPEED – Mission Clean Munich: Werbefilm der Speed Gebäudereinigung München"><source src="/assets/video/speed-mission-clean-munich.mp4" type="video/mp4"/><a href="/assets/video/speed-mission-clean-munich.mp4">Film „SPEED – Mission Clean Munich“ ansehen</a></video>
-</div>
-<div id="w-node-b9c8a1ff-96ef-e7bb-d2ca-7b9b5a9a397c-4a1e8e94" data-w-id="b9c8a1ff-96ef-e7bb-d2ca-7b9b5a9a397c" style="opacity:0" class="content1 mittig">
-<div class="benefits-div-block"><img src="/assets/img/icon-haken.svg" loading="lazy" width="90" alt="Häkchen-Icon" class="image-3"/>
-<p class="paragraph_links flie-text white mittig"><strong class="bold-text-11">Zuverlässigkeit, auf die Sie sich verlassen können</strong><br/>Wir erscheinen pünktlich, arbeiten gründlich und sind auch kurzfristig für Sie da – ganz ohne versteckte Kosten, leere Versprechen oder Kompromisse.</p>
-</div>
-<div class="benefits-div-block"><img src="/assets/img/icon-haken.svg" loading="lazy" width="90" alt="Häkchen-Icon" class="image-3"/>
-<p class="paragraph_links flie-text white mittig"> <strong class="bold-text-13">Individuelle Reinigungskonzepte</strong> <br/>Ob Büro, Praxis oder Privathaushalt – wir erstellen maßgeschneiderte Lösungen, die exakt zu Ihren Anforderungen, Zeitplänen und Wünschen passen.</p>
-</div>
-<div class="benefits-div-block"><img src="/assets/img/icon-haken.svg" loading="lazy" width="90" alt="Häkchen-Icon" class="image-3"/>
-<p class="paragraph_links flie-text white mittig"> <strong class="bold-text-12">Sauberkeit mit System und Qualität </strong> <br/>Dank moderner Reinigungsmethoden, geschultem Personal und umweltfreundlichen Reinigungsmitteln garantieren wir konstant hohe Reinigungsqualitäten.</p>
-</div>
-<div class="benefits-div-block"><img src="/assets/img/icon-haken.svg" loading="lazy" width="90" alt="Häkchen-Icon" class="image-3"/>
-<p class="paragraph_links flie-text white mittig"> <strong class="bold-text-13">Diskrete und vertrauensvolle Zusammenarbeit</strong>  <br/>Wir arbeiten unauffällig, vertraulich und mit dem höchsten Maß an Professionalität – besonders in sensiblen Bereichen wie Arztpraxen oder Kanzleien.</p>
-</div>
-<div class="w-layout-blockcontainer anfrage w-container"><a href="/kontakt" class="button-4 w-button">Jetzt kostenlos anfragen </a>
-</div>
+<div class="sp-film">
+<video controls playsinline preload="none" width="1280" height="720" poster="/assets/img/speed-mission-clean-munich-poster.jpg" title="SPEED – Mission Clean Munich: Werbefilm der Speed Gebäudereinigung München"><source src="/assets/video/speed-mission-clean-munich.mp4" type="video/mp4"/><a href="/assets/video/speed-mission-clean-munich.mp4">Film „SPEED – Mission Clean Munich“ ansehen</a></video>
+<p class="sp-film-hinweis">Unser Werbefilm „Mission Clean Munich“. Flugszenen und Technik sind fiktionale Effekte.</p>
 </div>
 </div>
 </section>
-<section class="section1 smoke">
-<h2 class="heading2 heading-2 mittig">Unsere Dienstleistungen<br/></h2>
-<div data-w-id="e649f6c7-368b-4893-997c-962208b78e6f" style="opacity:0" class="w-layout-grid grid_leistungen_1 mobile">
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-water.avif" loading="lazy" alt="Reinigung München" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h3 class="heading1 heading-2">Teppichreinigung<br/></h3>
-</div>
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-house.avif" loading="lazy" alt="" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h4 class="heading1 heading-2">Gebäudereinigung</h4>
-</div>
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-clean-3.avif" loading="lazy" alt="" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h4 class="heading1 heading-2">Büroreinigung<br/></h4>
-</div>
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-household.avif" loading="lazy" alt="" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h4 class="heading1 heading-2">Grundreinigung<br/></h4>
-</div>
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-clean-2.avif" loading="lazy" alt="" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h4 class="heading1 heading-2">Fassadenreinigung<br/></h4>
-</div>
-<div class="content_block centre">
-<div class="relative"><img width="0" height="0" src="/assets/img/icon-spray.avif" loading="lazy" alt="" class="icon"/>
-<div class="circle highlights">
-</div>
-</div>
-<h4 class="heading1 heading-2">Glasreinigung<br/></h4>
-</div>
-</div><a href="/leistungen" class="button w-button">Mehr</a>
-</section>
-<section class="section2 grey">
-<div class="relative_800"><img src="/assets/img/cleaning-13.jpg" loading="lazy" width="300" height="400" alt="Gebäudereiniger München" srcset="/assets/img/cleaning-13-p-800.jpeg 800w, /assets/img/cleaning-13.jpg 1400w" sizes="300px" class="image2"/>
-<div class="absolute_100">
-<div data-w-id="aef0e74d-3b93-6663-bcbd-f7f8496de638" class="heading_big heading-3 wie-h1" aria-hidden="true">Home</div>
-</div>
-</div>
-<div data-w-id="876683ae-827d-66ac-896c-27899eb413b3" style="opacity:0" class="content_block_1">
-<h2 class="heading2 heading-2"><strong>Mehr als Reinigung – Ihr SPEED-Team aus München</strong><br/></h2>
-<p class="paragraph_links flie-text background">Ob Büroreinigung, Tatortreinigung oder die Pflege privater Haushalte – unsere Arbeit führt uns oft in besonders sensible Bereiche. Wir wissen: Diskretion ist keine Option, sondern eine Selbstverständlichkeit.<br/>‍<br/>Unsere Mitarbeitenden arbeiten mit größter Sorgfalt, Zuverlässigkeit und dem notwendigen Feingefühl – sowohl im geschäftlichen als auch im privaten Umfeld. Vertrauen bildet die Grundlage jeder Zusammenarbeit mit uns.<br/>‍<br/>Seit vielen Jahren sind wir spezialisiert auf Büro- und Fassadenreinigung in München und Umgebung. Zahlreiche Kundinnen und Kunden setzen bereits langfristig auf die Qualität und Verlässlichkeit unseres Teams.</p>
+<section class="sp-fakten" aria-label="Speed in Zahlen">
+<div class="sp-wrap sp-fakten-grid">
+<div class="sp-fakt"><strong>XX</strong><span>Jahre Erfahrung in München</span></div>
+<div class="sp-fakt"><strong>XX</strong><span>betreute Objekte</span></div>
+<div class="sp-fakt"><strong>XX</strong><span>Mitarbeiterinnen und Mitarbeiter</span></div>
 </div>
 </section>
-<section class="section4 abst">
-<div data-w-id="dc4e839a-0d45-df71-3dda-1f0120951f5b" style="opacity:0" class="content">
-<div class="heading3 heading-2 wie-h1" aria-hidden="true">01</div>
-<h2 class="heading4 heading-1">Erfahrung</h2>
-<p class="paragraph_mittig flie-text">SPEED Reinigung München ermöglicht es Verbrauchern, eine Reinigungskraft in München oder anderen Städten zu finden. Zusätzlich dazu garantiert SPEED Gebäudereinigung München seinen Kunden volle finanzielle Sicherheit.<br/></p>
+<section class="sp-abschnitt">
+<div class="sp-wrap">
+<h2 class="sp-h2">Unsere Leistungen</h2>
+<p class="sp-unter">Von der täglichen Büroreinigung bis zur Glasfassade – alles aus einer Hand.</p>
+<div class="sp-karten">
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-3-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Büroreinigung</h3><p>Saubere Arbeitsplätze, Küchen und Sanitärräume – auf Wunsch außerhalb Ihrer Bürozeiten.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/2reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Glas- und Fensterreinigung</h3><p>Streifenfreie Fenster, Rahmen und Glasflächen. <strong>Bereits ab 1,99 € pro m²*</strong></p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/6reinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Fassadenreinigung</h3><p>Schonende Reinigung von Glas-, Stein- und Metallfassaden für einen gepflegten ersten Eindruck.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-34-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Unterhaltsreinigung</h3><p>Regelmäßige Reinigung nach festem Plan – täglich, wöchentlich oder nach Bedarf.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/cleaning-33-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Grundreinigung</h3><p>Gründliche Tiefenreinigung, zum Beispiel nach Umbau, Umzug oder vor der Übergabe.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
+<a href="/leistungen" class="sp-karte"><img src="/assets/img/teppichreinigung-700x410.jpg" width="700" height="410" loading="lazy" alt=""/><div class="sp-karte-text"><h3>Teppichreinigung</h3><p>Fasertiefe Reinigung von Teppichböden und Läufern in Büro, Praxis und Wohnung.</p><span class="sp-mehr">Mehr erfahren</span></div></a>
 </div>
-<div class="w-layout-grid grid-4">
-<div data-w-id="54c5a38b-cf3c-4f2f-0e3e-37e3ce8237dc" style="opacity:0" class="content_house highlights">
-<div class="heading3 heading-2 wie-h1" aria-hidden="true">02</div>
-<h2 class="heading4 heading-1">Qualität</h2>
-<p class="paragraph_mittig flie-text">Unsere geschulten Reinigungskräfte bringen auf Wunsch eigene Reinigungsmittel mit. Ob Wohnung, Büro oder Gebäude – wir reinigen gründlich, diskret und zuverlässig, auch außerhalb Ihrer Bürozeiten.<br/></p>
+<p class="sp-fussnote">* Preis netto zzgl. gesetzlicher Umsatzsteuer, abhängig von Flächengröße, Zugänglichkeit, Verschmutzungsgrad und Leistungsumfang.</p>
+<p class="sp-mitte"><a href="/leistungen" class="sp-btn sp-btn-dunkel">Alle Leistungen ansehen</a></p>
 </div>
-<div data-w-id="fe2d2a4f-903c-7e0a-109a-8e360b1d7fbc" style="opacity:0" class="content_house image_background">
-<div class="heading3 heading-2 wei wie-h1" aria-hidden="true">03</div>
-<h2 class="heading4 heading-1"><strong><em class="italic-text">Egal ob kleines Büro oder großes Gebäude – wir sind für Sie da.<br/></em></strong></h2>
-<p class="paragraph_mittig flie-text">Reinigungskräfte findet man heute schnell online – doch nicht jeder Anbieter ist vertrauenswürdig. Wenn es keine persönliche Empfehlung gibt, hilft SPEED Reinigung München: Wir vermitteln geprüfte, erfahrene und zuverlässige Reinigungskräfte. Seit Jahren vertrauen uns Kunden in München bei Büro- und Fassadenreinigung – für sichtbare Sauberkeit und Ordnung am Arbeitsplatz.<br/></p>
+</section>
+<section class="sp-abschnitt sp-hell">
+<div class="sp-wrap">
+<h2 class="sp-h2">So läuft es ab</h2>
+<p class="sp-unter">In drei Schritten zu sauberen Räumen.</p>
+<ol class="sp-schritte">
+<li><span class="sp-nr">1</span><h3>Anfrage</h3><p>Sie schreiben uns oder rufen an und sagen kurz, was gereinigt werden soll.</p></li>
+<li><span class="sp-nr">2</span><h3>Besichtigung und Angebot</h3><p>Wir sehen uns das Objekt an und Sie erhalten ein unverbindliches Angebot.</p></li>
+<li><span class="sp-nr">3</span><h3>Reinigung</h3><p>Unser Team reinigt zum vereinbarten Termin – gründlich und pünktlich.</p></li>
+</ol>
+</div>
+</section>
+<section class="sp-abschnitt">
+<div class="sp-wrap sp-warum">
+<div class="sp-warum-bild"><img src="/assets/img/cleaning-13.jpg" srcset="/assets/img/cleaning-13-p-800.jpeg 800w, /assets/img/cleaning-13.jpg 1400w" sizes="(max-width: 900px) 100vw, 520px" width="1400" height="1867" loading="lazy" alt=""/></div>
+<div>
+<h2 class="sp-h2 sp-links">Warum Speed?</h2>
+<ul class="sp-vorteile">
+<li><h3>Zuverlässig</h3><p>Wir erscheinen pünktlich, arbeiten gründlich und sind auch kurzfristig für Sie da.</p></li>
+<li><h3>Individuell</h3><p>Ob Büro, Praxis oder Privathaushalt – das Reinigungskonzept richtet sich nach Ihren Zeiten und Wünschen.</p></li>
+<li><h3>Qualität mit System</h3><p>Geschultes Personal, moderne Reinigungsmethoden und umweltfreundliche Reinigungsmittel.</p></li>
+<li><h3>Diskret</h3><p>Vertraulich und unauffällig – besonders in sensiblen Bereichen wie Arztpraxen oder Kanzleien.</p></li>
+</ul>
 </div>
 </div>
 </section>
-<div class="w-layout-blockcontainer anfrage w-container"><a href="/kontakt" class="button-4 w-button">Jetzt kostenlos anfragen </a>
+<section class="sp-cta">
+<div class="sp-wrap sp-cta-grid">
+<div>
+<h2 class="sp-h2 sp-links sp-weiss">Jetzt unverbindliches Angebot anfordern</h2>
+<p>Sagen Sie uns kurz, worum es geht – wir melden uns bei Ihnen.</p>
 </div>
-<section class="section5 smoke">
-<div class="w-embed w-script">
-<section style="max-width: 800px; margin: 0 auto; padding: 2rem; background: #f9f9f9; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.1);">
-  <h2 style="text-align: center; color: #2c3e50; font-size: 2rem; margin-bottom: 1rem;">
-    Kundenservice & Kontakt
-  </h2>
-  <p style="text-align: center; font-size: 1rem; color: #555; margin-bottom: 2rem;">
-    Haben Sie Fragen oder wünschen ein individuelles Angebot? Wir sind gerne für Sie da!
-  </p>
-  
-  <div style="animation: fadeIn 1s ease-in-out;">
-    <script src="https://apps.elfsight.com/p/platform.js" defer></script>
-    <div class="elfsight-app-6ed86dbf-e325-4bad-baae-cb1ef32849b4">
-</div>
-  </div>
-</section>
-
-<style>
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-</style>
+<div class="sp-buttons"><a href="/kontakt" class="sp-btn sp-btn-gruen">Angebot anfordern</a><a href="tel:+491785755641" class="sp-btn sp-btn-rand">0178 5755641</a></div>
 </div>
 </section>
+</main>
+<div class="sp-mobil-leiste"><a href="tel:+491785755641">Anrufen</a><a href="/kontakt" class="sp-mobil-gruen">Angebot anfordern</a></div>
 <?php require __DIR__ . '/includes/footer.php'; ?>

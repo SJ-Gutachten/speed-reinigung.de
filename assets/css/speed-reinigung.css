@@ -4304,6 +4304,97 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 /* Logo-Link im Seitenkopf: verändert weder Anordnung noch Farbe. */
 .logo-link { display: contents; color: inherit; }
 
-/* Eigener Film auf der Startseite: füllt den Videorahmen wie zuvor das eingebettete YouTube-Video. */
-.w-video video.film { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; background-color: #000; border: none; }
+/* ===== Neue Startseite (Dezember 2026): alle Regeln beginnen mit .sp ===== */
+.sp { --sp-dunkel: #262626; --sp-dunkel-2: #3c3c3b; --sp-gruen: #01ae50; --sp-gruen-dunkel: #018f42; --sp-text: #2b2b2a; --sp-grau: #5f5f5e; --sp-hell: #f4f5f4; font-family: 'Ubuntu', Arial, sans-serif; color: var(--sp-text); font-size: 17px; line-height: 1.6; }
+.sp *, .sp-mobil-leiste * { box-sizing: border-box; }
+.sp h1, .sp h2, .sp h3, .sp p, .sp ul, .sp ol { margin: 0; padding: 0; }
+.sp p { line-height: 1.6; }
+.sp ul, .sp ol { list-style: none; }
+.sp img, .sp video { display: block; max-width: 100%; height: auto; }
+.sp-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+.sp-gruen { color: var(--sp-gruen); }
+.sp-weiss { color: #fff; }
+.sp-mitte { text-align: center; }
+
+.sp-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 26px; border-radius: 8px; border: 2px solid transparent; font-size: 17px; font-weight: 500; line-height: 1.2; text-decoration: none; transition: background-color .15s, border-color .15s, color .15s; }
+.sp-btn-gruen { background-color: var(--sp-gruen); color: #fff; }
+.sp-btn-gruen:hover { background-color: var(--sp-gruen-dunkel); color: #fff; }
+.sp-btn-rand { border-color: rgba(255,255,255,.6); color: #fff; }
+.sp-btn-rand:hover { border-color: #fff; background-color: rgba(255,255,255,.1); color: #fff; }
+.sp-btn-dunkel { background-color: var(--sp-dunkel); color: #fff; }
+.sp-btn-dunkel:hover { background-color: #000; color: #fff; }
+.sp-btn:focus-visible, .sp-karte:focus-visible { outline: 3px solid var(--sp-gruen); outline-offset: 3px; }
+.sp-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+
+.sp-hero { background-color: var(--sp-dunkel); color: #fff; padding: 72px 0 80px; }
+.sp-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.sp-eyebrow { color: var(--sp-gruen); font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 16px !important; }
+.sp .sp-h1 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: #fff; }
+.sp-lead { font-size: 19px; color: #d9d9d8; margin: 22px 0 32px !important; max-width: 520px; }
+.sp-film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background-color: #000; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.sp-film-hinweis { font-size: 13px; color: #a9a9a8; margin-top: 12px !important; }
+
+.sp-fakten { background-color: var(--sp-dunkel-2); color: #fff; padding: 30px 0; }
+.sp-fakten-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center; }
+.sp-fakt strong { display: block; font-size: 36px; line-height: 1.1; font-weight: 700; color: var(--sp-gruen); }
+.sp-fakt span { font-size: 15px; color: #d9d9d8; }
+
+.sp-abschnitt { padding: 88px 0; background-color: #fff; }
+.sp-abschnitt.sp-hell { background-color: var(--sp-hell); }
+.sp .sp-h2 { font-size: clamp(27px, 3vw, 38px); line-height: 1.2; font-weight: 700; text-align: center; color: var(--sp-text); }
+.sp .sp-h2.sp-links { text-align: left; }
+.sp .sp-h2.sp-weiss { color: #fff; }
+.sp-unter { text-align: center; color: var(--sp-grau); margin: 12px auto 48px !important; max-width: 620px; }
+
+.sp-karten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.sp-karte { display: flex; flex-direction: column; background-color: #fff; border: 1px solid #e3e4e3; border-radius: 12px; overflow: hidden; color: var(--sp-text); text-decoration: none; transition: box-shadow .2s, transform .2s; }
+.sp-karte:hover { box-shadow: 0 14px 34px rgba(0,0,0,.12); transform: translateY(-3px); color: var(--sp-text); }
+.sp-karte img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.sp-karte-text { display: flex; flex-direction: column; flex: 1; padding: 22px 22px 24px; }
+.sp .sp-karte h3 { font-size: 21px; line-height: 1.25; font-weight: 700; margin-bottom: 8px; }
+.sp-karte p { font-size: 16px; color: var(--sp-grau); margin-bottom: 18px !important; }
+.sp-karte p strong { color: var(--sp-text); white-space: nowrap; }
+.sp-mehr { margin-top: auto; color: var(--sp-gruen-dunkel); font-weight: 500; }
+.sp-mehr::after { content: " \2192"; }
+.sp-fussnote { font-size: 13px; color: var(--sp-grau); margin: 22px 0 36px !important; }
+
+.sp-schritte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.sp-schritte li { background-color: #fff; border-radius: 12px; padding: 30px 26px; }
+.sp-nr { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background-color: var(--sp-gruen); color: #fff; font-size: 20px; font-weight: 700; margin-bottom: 16px; }
+.sp .sp-schritte h3, .sp .sp-vorteile h3 { font-size: 20px; line-height: 1.3; font-weight: 700; margin-bottom: 6px; }
+.sp-schritte p, .sp-vorteile p { color: var(--sp-grau); font-size: 16px; }
+
+.sp-warum { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); gap: 60px; align-items: center; }
+.sp-warum-bild img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; }
+.sp-vorteile { display: grid; gap: 22px; margin-top: 30px !important; }
+.sp-vorteile li { padding-left: 20px; border-left: 4px solid var(--sp-gruen); }
+
+.sp-cta { background-color: var(--sp-dunkel); color: #d9d9d8; padding: 64px 0; }
+.sp-cta-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
+.sp-cta p { margin-top: 8px !important; }
+
+.sp-mobil-leiste { display: none; }
+
+@media screen and (max-width: 900px) {
+  .sp-hero { padding: 48px 0 56px; }
+  .sp-hero-grid, .sp-warum { grid-template-columns: 1fr; gap: 36px; }
+  .sp-karten { grid-template-columns: repeat(2, 1fr); }
+  .sp-schritte { grid-template-columns: 1fr; }
+  .sp-abschnitt { padding: 64px 0; }
+  .sp-warum-bild img { aspect-ratio: 16 / 10; }
+}
+
+@media screen and (max-width: 600px) {
+  .sp { font-size: 16px; }
+  .sp-wrap { padding: 0 18px; }
+  .sp-karten { grid-template-columns: 1fr; }
+  .sp-fakten-grid { gap: 12px; }
+  .sp-fakt strong { font-size: 28px; }
+  .sp-fakt span { font-size: 13px; }
+  .sp-buttons .sp-btn { width: 100%; }
+  .sp-mobil-leiste { display: grid; grid-template-columns: 1fr 1.4fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900; background-color: #262626; box-shadow: 0 -4px 16px rgba(0,0,0,.25); padding-bottom: env(safe-area-inset-bottom); font-family: 'Ubuntu', Arial, sans-serif; }
+  .sp-mobil-leiste a { display: flex; align-items: center; justify-content: center; min-height: 54px; color: #fff; font-size: 16px; font-weight: 500; text-decoration: none; }
+  .sp-mobil-leiste .sp-mobil-gruen { background-color: #01ae50; }
+  body { padding-bottom: 54px; }
+}
 
