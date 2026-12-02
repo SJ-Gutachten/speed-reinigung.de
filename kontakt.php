@@ -49,6 +49,7 @@ require __DIR__ . '/includes/header.php';
 <li><span>E-Mail</span><a href="mailto:info@speed-reinigung.de">info@speed-reinigung.de</a></li>
 <li><span>Adresse</span>Zietenstraße 8<br/>80807 München</li>
 </ul>
+<img src="/assets/img/speed-fahrzeug.jpg" width="1000" height="750" loading="lazy" alt="Fahrzeug der Speed Gebäudereinigung im Einsatz" class="sp-kontakt-bild"/>
 <a href="https://maps.app.goo.gl/o6hiAG5ged6Q4JpJ6" target="_blank" rel="noopener" class="sp-karte-link"><img src="/assets/img/karte-standort.webp" loading="lazy" alt="Karte mit dem Standort Zietenstraße 8, 80807 München" srcset="/assets/img/karte-standort-p-500.webp 500w, /assets/img/karte-standort-p-800.webp 800w, /assets/img/karte-standort-p-1080.webp 1080w, /assets/img/karte-standort.webp 1350w" sizes="(max-width: 900px) 100vw, 480px"/></a>
 </div>
 <div class="sp-form">

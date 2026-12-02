@@ -7,7 +7,7 @@ $page = [
     'webflow_js'  => 'webflow.4fc03f2d.a87a8a1a6fe75fee.js',
 ];
 // Bilder der Galerie in Anzeigereihenfolge (Dateien unter /assets/img, jeweils mit -p-500 und -p-800).
-$bilder = ['galerie-21', 'galerie-22', 'galerie-23', 'galerie-24', 'galerie-25', 'galerie-26', 'galerie-27', 'galerie-28', 'galerie-29', 'galerie-30', 'galerie-31', 'galerie-32', 'galerie-33', 'galerie-34', 'galerie-35', 'galerie-36', 'galerie-37', 'galerie-38', 'galerie-39', 'galerie-40', 'galerie-41', 'galerie-01', 'galerie-02', 'galerie-03', 'galerie-05', 'galerie-04', 'galerie-06', 'galerie-09', 'galerie-11', 'galerie-12', 'galerie-08', 'galerie-13', 'galerie-webseite'];
+$bilder = ['galerie-42', 'galerie-43', 'galerie-44', 'galerie-45', 'galerie-46', 'galerie-47', 'galerie-48', 'galerie-49', 'galerie-50', 'galerie-51', 'galerie-52', 'galerie-53', 'galerie-54', 'galerie-21', 'galerie-22', 'galerie-23', 'galerie-24', 'galerie-25', 'galerie-26', 'galerie-27', 'galerie-28', 'galerie-29', 'galerie-30', 'galerie-31', 'galerie-32', 'galerie-33', 'galerie-34', 'galerie-35', 'galerie-36', 'galerie-37', 'galerie-38', 'galerie-39', 'galerie-40', 'galerie-41', 'galerie-01', 'galerie-02', 'galerie-03', 'galerie-05', 'galerie-04', 'galerie-06', 'galerie-09', 'galerie-11', 'galerie-12', 'galerie-08', 'galerie-13', 'galerie-webseite'];
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/includes/header.php';
 ?>
