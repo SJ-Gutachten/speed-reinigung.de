@@ -4541,3 +4541,9 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
   .sp-kennzahlen { grid-template-columns: 1fr 1fr; }
   .sp-balken { display: none; }
 }
+
+/* Leistungskarten der Startseite: unvollständige letzte Reihe mittig (z. B. 7 Karten) */
+.sp-karten { display: flex; flex-wrap: wrap; justify-content: center; }
+.sp-karten .sp-karte { width: calc((100% - 52px) / 3); }
+@media screen and (max-width: 900px) { .sp-karten .sp-karte { width: calc((100% - 26px) / 2); } }
+@media screen and (max-width: 600px) { .sp-karten .sp-karte { width: 100%; } }
