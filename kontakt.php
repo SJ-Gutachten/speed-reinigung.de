@@ -53,7 +53,7 @@ require __DIR__ . '/includes/header.php';
 </div>
 <div class="sp-form">
 <h2>Senden Sie uns eine Nachricht</h2>
-<form id="Kontaktformular" name="wf-form-Kontaktformular" data-name="Kontaktformular" method="post" action="/kontakt-senden.php">
+<form id="Kontaktformular" name="wf-form-Kontaktformular" data-name="Kontaktformular" method="post" action="/kontakt-senden.php" enctype="multipart/form-data">
 <?php /* Spamschutz: verstecktes Feld (muss leer bleiben) und Zeitstempel-Token, siehe kontakt-senden.php */ ?>
 <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="website">Bitte dieses Feld leer lassen</label><input type="text" name="website" id="website" tabindex="-1" autocomplete="off"/></div><input type="hidden" name="_ts" value="<?= e(form_token()) ?>"/>
 <div class="sp-form-zeile">
@@ -62,6 +62,8 @@ require __DIR__ . '/includes/header.php';
 </div>
 <label for="email">E-Mail</label><input maxlength="256" name="E-Mail" data-name="E Mail:" type="email" id="email" autocomplete="email" required=""/>
 <label for="Ihre-Nachricht">Ihre Nachricht</label><textarea id="Ihre-Nachricht" name="Ihre-Nachricht" maxlength="5000" data-name="Ihre Nachricht:" rows="6"></textarea>
+<label for="Anhang">Fotos oder Dateien <span class="sp-form-optional">(optional)</span></label><input type="file" id="Anhang" name="Anhang[]" multiple accept="image/jpeg,image/png,image/webp,application/pdf" data-max-dateien="<?= (int) config()['upload_max_files'] ?>" data-max-mb="<?= (int) config()['upload_max_mb'] ?>" data-gesamt-mb="<?= (int) config()['upload_total_mb'] ?>"/>
+<p class="sp-form-hinweis">Bis zu <?= (int) config()['upload_max_files'] ?> Dateien (JPG, PNG, WebP oder PDF), je höchstens <?= (int) config()['upload_max_mb'] ?> MB, zusammen höchstens <?= (int) config()['upload_total_mb'] ?> MB.</p>
 <label class="sp-form-haken"><input type="checkbox" name="Datenschutzzustimmung" id="Datenschutzzustimmung" data-name="Datenschutzzustimmung:" required=""/><span>*Ich habe die <a href="/datenschutz">Datenschutzerklärung</a> zur Kenntnis genommen.<br/>Ich stimme zu, dass meine Angaben zur Kontaktaufnahme und für Rückfragen dauerhaft gespeichert werden.</span></label>
 <input type="submit" data-wait="Einen Moment bitte..." class="sp-btn sp-btn-gruen" value="Senden"/>
 </form>

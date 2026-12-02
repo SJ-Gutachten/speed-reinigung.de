@@ -6,7 +6,7 @@ Aus Webflow übernommen; Struktur und Ablauf stehen in `README.md`, der Ausgangs
 ## Nicht ohne ausdrücklichen Auftrag ändern
 
 - `impressum.php` und `datenschutz.php` (Rechtstexte), auch keine „harmlosen“ Tippfehler.
-- Tracking: Die Website setzt keines ein. Dienste, die Cookies setzen oder Daten an Dritte senden, nur nach Absprache einbinden – sie brauchen eine Einwilligung der Besucher und einen Abschnitt in der Datenschutzerklärung.
+- Tracking: Die Website zählt Besucher nur selbst und ohne Cookies (`includes/zaehler.php`). Dienste, die Cookies setzen oder Daten an Dritte senden, nur nach Absprache einbinden – sie brauchen eine Einwilligung der Besucher und einen Abschnitt in der Datenschutzerklärung.
 - Texte und Design der Seiten. Auffälligkeiten aus `ANALYSE.md` werden nur auf Wunsch behoben.
 - DNS, insbesondere die E-Mail-Einträge (MX, SPF, DKIM, DMARC).
 

@@ -26,4 +26,9 @@ return [
     'max_seconds'   => 86400,   // Formular älter als 24 h = neu laden
     'max_per_hour'  => 5,       // Anfragen je Besucher und Stunde
     'max_links'     => 3,       // mehr Links in der Nachricht = Spam
+
+    // Anhänge im Kontaktformular (JPG, PNG, WebP, PDF)
+    'upload_max_files' => 5,    // Dateien je Anfrage
+    'upload_max_mb'    => 8,    // Größe je Datei
+    'upload_total_mb'  => 15,   // Größe aller Dateien zusammen (E-Mail-Postfächer nehmen meist bis 25 MB an)
 ];

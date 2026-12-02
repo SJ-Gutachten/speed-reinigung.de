@@ -4514,3 +4514,29 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 /* Meldungsseiten (404, Danke) */
 .sp-meldung { padding: 96px 0 110px; }
 .sp-meldung .sp-lead { margin-bottom: 30px !important; }
+
+/* Kontaktformular: Dateianhang */
+.sp-form-optional { font-weight: 400; color: var(--sp-grau); }
+.sp-form input[type="file"] { display: block; width: 100%; padding: 10px; border: 1px dashed #b5b6b5; border-radius: 8px; background-color: #fff; font: inherit; font-size: 15px; color: var(--sp-text); }
+.sp-form input[type="file"]::file-selector-button { margin-right: 12px; padding: 8px 14px; border: 0; border-radius: 6px; background-color: var(--sp-dunkel); color: #fff; font: inherit; font-size: 15px; cursor: pointer; }
+.sp-form input[type="file"]:focus-visible { outline: 3px solid var(--sp-gruen); outline-offset: 1px; }
+.sp-form .sp-form-hinweis { font-size: 13px; color: var(--sp-grau); margin-top: 4px; }
+
+/* Statistikseite (nur Betreiber) */
+.sp-anmeldung { max-width: 420px; display: grid; gap: 10px; }
+.sp-anmeldung input[type="password"] { display: block; width: 100%; padding: 12px 14px; border: 1px solid #c9cac9; border-radius: 8px; font: inherit; font-size: 16px; }
+.sp-kennzahlen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.sp-kennzahlen div { background-color: var(--sp-hell); border-radius: 12px; padding: 22px 18px; }
+.sp-kennzahlen strong { display: block; font-size: 34px; line-height: 1.1; color: var(--sp-gruen-dunkel); }
+.sp-kennzahlen span { font-size: 15px; color: var(--sp-grau); }
+.sp .sp-stat-titel { font-size: 24px; margin: 44px 0 14px; }
+.sp-tabelle { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.sp-tabelle th { text-align: left; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--sp-grau); padding: 8px 10px; border-bottom: 2px solid #e3e4e3; }
+.sp-tabelle td { padding: 8px 10px; border-bottom: 1px solid #ececec; }
+.sp-balken { width: 40%; }
+.sp-balken span { display: block; height: 10px; min-width: 2px; border-radius: 5px; background-color: var(--sp-gruen); }
+
+@media screen and (max-width: 600px) {
+  .sp-kennzahlen { grid-template-columns: 1fr 1fr; }
+  .sp-balken { display: none; }
+}

@@ -1,6 +1,8 @@
 <?php
 /** Dokumentkopf. Erwartet $page (siehe Seiten-Dateien im Hauptverzeichnis). */
 require_once __DIR__ . '/funktionen.php';
+require_once __DIR__ . '/zaehler.php';
+besuch_zaehlen($page); // Besucherzähler ohne Cookies, siehe zaehler.php
 $title = e($page['title']);
 $desc  = isset($page['description']) ? e($page['description']) : null;
 $basis = 'https://speed-reinigung.de';

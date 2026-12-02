@@ -56,10 +56,20 @@ Absenden, höchstens 5 Anfragen je Besucher und Stunde, höchstens 3 Links in de
 Abweichende Einstellungen für einen einzelnen Server gehören in eine Datei `config.local.php` im
 Hauptverzeichnis. Sie wird nicht ins Repository übernommen.
 
-## Tracking
+## Besucherzähler
 
-Die Website setzt kein Tracking ein. Der Google Tag Manager wurde entfernt; er hatte ausschließlich ein Facebook-Pixel geladen.
-Soll später wieder ein Dienst eingebunden werden, der Cookies setzt oder Daten an Dritte sendet, braucht er eine Einwilligung der Besucher
+Die Website zählt Besucher und Seitenaufrufe selbst (`includes/zaehler.php`), ohne Cookies und ohne fremde Dienste.
+Ein Besucher wird je Tag über einen Kurzwert aus IP-Adresse, Browserkennung, Datum und geheimem Schlüssel erkannt;
+der Kurzwert wird am Folgetag gelöscht, IP-Adressen werden nicht gespeichert. Dauerhaft liegen nur Zahlen in `storage/statistik/`.
+
+Die Auswertung steht unter `/statistik`. Die Seite gibt es nur, wenn in `config.local.php` ein Kennwort eingetragen ist:
+
+```php
+<?php return ['statistik_kennwort' => '...'];
+```
+
+Dienste, die Cookies setzen oder Daten an Dritte senden (Google Analytics, Facebook-Pixel), sind nicht eingebunden.
+Soll später einer dazukommen, braucht er eine Einwilligung der Besucher
 (Vorlage: `assets/js/einwilligung.js` im Repository von sj-gutachten.de) und einen Abschnitt in der Datenschutzerklärung.
 
 ## Lokal testen
