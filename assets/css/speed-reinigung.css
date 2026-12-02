@@ -4335,7 +4335,7 @@ h1:where(.wie-h3) { margin-top: 20px; margin-bottom: 10px; font-size: 24px; font
 .sp-film-hinweis { font-size: 13px; color: #a9a9a8; margin-top: 12px !important; }
 
 .sp-fakten { background-color: var(--sp-dunkel-2); color: #fff; padding: 30px 0; }
-.sp-fakten-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center; }
+.sp-fakten-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); justify-content: center; gap: 24px; text-align: center; }
 .sp-fakt strong { display: block; font-size: 36px; line-height: 1.1; font-weight: 700; color: var(--sp-gruen); }
 .sp-fakt span { font-size: 15px; color: #d9d9d8; }
 

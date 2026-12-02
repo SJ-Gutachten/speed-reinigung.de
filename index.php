@@ -26,9 +26,8 @@ require __DIR__ . '/includes/header.php';
 </section>
 <section class="sp-fakten" aria-label="Speed in Zahlen">
 <div class="sp-wrap sp-fakten-grid">
-<div class="sp-fakt"><strong>XX</strong><span>Jahre Erfahrung in München</span></div>
-<div class="sp-fakt"><strong>XX</strong><span>betreute Objekte</span></div>
-<div class="sp-fakt"><strong>XX</strong><span>Mitarbeiterinnen und Mitarbeiter</span></div>
+<div class="sp-fakt"><strong>35</strong><span>Jahre Erfahrung</span></div>
+<div class="sp-fakt"><strong>Über 100</strong><span>betreute Objekte</span></div>
 </div>
 </section>
 <section class="sp-abschnitt">
